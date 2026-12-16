@@ -5,25 +5,25 @@ class ZlsDev < Formula
 
   if OS.mac?
     if Hardware::CPU.intel?
-      sha256 "00d2eaf1b7109c833a288bd8dc2b9f36dee41361510fd1adde95fc3f4e8cb40b" # x86_64-macos
+      sha256 "72168e8284e262b009386fcf5b6ccd04542fb6e81046f84371f26c86491d6713" # x86_64-macos
     else
       arch = "aarch64"
-      sha256 "ce32314bcb5b10d04e7e5dd4a069ee50acb274cd658768a7edc2455d7443408f" # aarch64-macos
+      sha256 "0ddec49bb41b930dabd80c1aa643074ad2ca48413421e823467c820e5c516f78" # aarch64-macos
     end
   else
     os = "linux"
     if Hardware::CPU.intel?
-      sha256 "b919b35c326dda8368d8e47be69ba28087caac383c32b63afaa8f3f794724ec5" # x86_64-linux
+      sha256 "5c26415ba441e5e97d48c69b549a096cd621c908c3291459dbdc254f5835b27f" # x86_64-linux
     else
       arch = "aarch64"
-      sha256 "73fbd74a54ddf84323b72ee5f39a8769ea9ba2dbb23288b6c438af0c6be7f770" # aarch64-linux
+      sha256 "f5a2f22fb41674abbc7313db1e23e898093a78d0b65765527821cd5178b171f7" # aarch64-linux
     end
   end
 
   desc "Development build of the ZLS language server for Zig"
   homepage "https://zigtools.org/zls/"
-  url "https://builds.zigtools.org/zls-#{arch}-#{os}-0.18.0-dev.78+d063b84f.tar.xz"
-  version "0.18.0-dev.78+d063b84f"
+  url "https://builds.zigtools.org/zls-#{arch}-#{os}-0.18.0-dev.79+ceb8d3f6.tar.xz"
+  version "0.18.0-dev.79+ceb8d3f6"
   license "MIT"
 
   livecheck do
