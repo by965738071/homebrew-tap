@@ -41,4 +41,8 @@ class ZigDev < Formula
     bin.install "zig"
     lib.install "lib" => "zig"
   end
+
+  # Homebrew 安装后的 Cleaner 会无条件删除 Cellar 里的 .tbd 文件（cleaner.rb），
+  # 而 zig 的 macOS libc 依赖 lib/libc/darwin/libSystem.tbd 才能链接系统库。
+  skip_clean "lib/zig/libc/darwin"
 end
