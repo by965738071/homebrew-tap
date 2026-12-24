@@ -5,25 +5,25 @@ class ZigDev < Formula
 
   if OS.mac?
     if Hardware::CPU.intel?
-      sha256 "0a0e0889ca7e995885615fa7090b647be5354c0d6dacc10a7c3a941df886d31f" # x86_64-macos
+      sha256 "390dea964ece1b34656a4aac4366b51410399d7be2520cf36c2b632fd95b54f2" # x86_64-macos
     else
       arch = "aarch64"
-      sha256 "a5b993c26a618cfa07ff4412c3e8efb77ed04c49df7a601d39dc7dfe33fd17d5" # aarch64-macos
+      sha256 "b855245a1020c8524d9d95eab4b8784e9f693f654ff0e6cec862ccfc23ee51f7" # aarch64-macos
     end
   else
     os = "linux"
     if Hardware::CPU.intel?
-      sha256 "15ad8e07036c67c4c64c6afb14970570e3113c04fd254e62bb78376102455df9" # x86_64-linux
+      sha256 "2e4573a2c5f344f4c32a3ba61488dba126aaf6c2e1b178b9ed8e7b01370ba5ea" # x86_64-linux
     else
       arch = "aarch64"
-      sha256 "f7f902cd6873841851b6a4c9000892d6f6ab796225fcc9829cf4e5bee0c4195b" # aarch64-linux
+      sha256 "1b3cad9bb31eb8fbfb6a2f32c6b036903124853d6036d661ef45d6d5b070c27b" # aarch64-linux
     end
   end
 
   desc "Development build of the Zig programming language"
   homepage "https://ziglang.org/"
-  url "https://ziglang.org/builds/zig-#{arch}-#{os}-0.18.0-dev.1936+475c4cee8.tar.xz"
-  version "0.18.0-dev.1936+475c4cee8"
+  url "https://ziglang.org/builds/zig-#{arch}-#{os}-0.18.0-dev.2015+515fccac4.tar.xz"
+  version "0.18.0-dev.2015+515fccac4"
   license "MIT"
 
   livecheck do
